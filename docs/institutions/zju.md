@@ -28,3 +28,4 @@
 | 计算机软件研究所 | [查看总览](../zju_se_faculty_network/README.md) |
 | ZJULearning 机器学习实验室 | [查看总览](../zju_zjulearning_faculty_network/README.md) |
 | ZLST / EAGLE 实验室 | [查看总览](../zju_zlst_faculty_network/README.md) |
+| ZIP Lab | [查看总览](../zju_ziplab_faculty_network/README.md) |

@@ -438,6 +438,9 @@ nav:
       - ZLST / EAGLE 实验室:
           - 总览: zju_zlst_faculty_network/README.md
           - 卜佳俊: zju_zlst_faculty_network/zju_zlst_bujiajun_network.md
+      - ZIP Lab:
+          - 总览: zju_ziplab_faculty_network/README.md
+          - 庄博涵: zju_ziplab_faculty_network/zju_ziplab_zhuangbohan_network.md
   - NJU:
       - 首页: institutions/nju.md
       - LAMDA 实验室:
