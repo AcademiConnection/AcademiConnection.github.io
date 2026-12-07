@@ -1069,6 +1069,22 @@ nav:
           - 陈云霁: ict_chip_faculty_network/ict_chip_chenyunji_network.md
           - 包云岗: ict_chip_faculty_network/ict_chip_baoyungang_network.md
           - 谭光明: ict_chip_faculty_network/ict_chip_tanguangming_network.md
+      - 计算所高性能计算机研究中心（国家智能计算机研究开发中心）:
+          - 总览: ict_hpc_faculty_network/README.md
+          - 张云泉: ict_hpc_faculty_network/ict_hpc_zhangyunquan_network.md
+          - 王展: ict_hpc_faculty_network/ict_hpc_wangzhan_network.md
+          - 贾伟乐: ict_hpc_faculty_network/ict_hpc_jiaweile_network.md
+          - 陶鼎文: ict_hpc_faculty_network/ict_hpc_taodingwen_network.md
+          - 何鑫: ict_hpc_faculty_network/ict_hpc_hexin_network.md
+          - 肖俊敏: ict_hpc_faculty_network/ict_hpc_xiaojunmin_network.md
+      - 计算所先进计算机系统研究中心（ACS）:
+          - 总览: ict_acs_faculty_network/README.md
+          - 陈明宇: ict_acs_faculty_network/ict_acs_chenmingyu_network.md
+          - 陈世敏: ict_acs_faculty_network/ict_acs_chenshimin_network.md
+          - 孙毓忠: ict_acs_faculty_network/ict_acs_sunyuzhong_network.md
+          - 王卅: ict_acs_faculty_network/ict_acs_wangsa_network.md
+          - 蒋德钧: ict_acs_faculty_network/ict_acs_jiangdejun_network.md
+          - 刘宇航: ict_acs_faculty_network/ict_acs_liuyuhang_network.md
       - 计算所 VIPL 视觉信息处理研究组:
           - 总览: ict_vipl_faculty_network/README.md
           - 陈熙霖: ict_vipl_faculty_network/ict_vipl_chenxilin_network.md
