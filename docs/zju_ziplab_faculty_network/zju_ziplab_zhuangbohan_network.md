@@ -64,7 +64,7 @@ ZIP Lab 目前处于快速扩张期，其官网成员页给出了较完整的培
 
 ### 3. 在读学生（浙大时期）
 
-据实验室官网，当前在读博士生包括 Weijie Wang（王伟杰，前馈式 3D 高斯泼溅方向，ZPressor/VolSplat/TriSplat 系列；所在实验室同方向的 MVSplat 为 Donny Y. Chen 一作）、Jiahao He、Xi Lin（系统侧）、Xiaoxuan He（Flash-GRPO/World-R1 方向）、Haoqian Meng、Shiyuan Zhang、Haomin Zhang 等 7 名，在读硕士生（Yuanyu He、Xiaolong Li、Youping Gu、Haoyu Zhao、Yuke Zhao、Ye Li、Guang Zhang、Mingda Lin、Xiyu Wu、Yanpei Gong、Ziyang Li 等）10 余名；此外尚有挂靠培养的蒙纳士在读博士（Zhuokun Chen、Akide Liu、Jin Ye）与阿德莱德在读博士（Feng Chen）。研究助理（Research Fellow）Zhiwei Tang 为阿里巴巴达摩院与浙江大学联合培养身份（据实验室官网标注），从事大模型高效解码方向（K-Forcing 等）。
+据实验室官网，当前在读博士生包括 Weijie Wang（王伟杰，前馈式 3D 高斯泼溅方向，ZPressor/VolSplat/TriSplat 系列；所在实验室同方向的 MVSplat 为 Donny Y. Chen 一作）、Jiahao He、Xi Lin（系统侧）、Xiaoxuan He（Flash-GRPO/World-R1 方向）、Haoqian Meng、Shiyuan Zhang、Haomin Zhang 等 7 名，在读硕士生（Yuanyu He、Xiaolong Li、Youping Gu、Haoyu Zhao、Yuke Zhao、Ye Li、Guang Zhang、Mingda Lin、Xiyu Wu、Yanpei Gong、Ziyang Li 等）10 余名；此外尚有挂靠培养的蒙纳士在读博士（Zhuokun Chen、Akide Liu、Jin Ye）与阿德莱德在读博士（Feng Chen）。研究助理（Research Fellow）Zhiwei Tang 为阿里巴巴达摩院与浙江大学联合培养身份（据实验室官网标注），从事大模型高效解码方向（K-Forcing 等），已单独立档，详见本目录 [zju_ziplab_zhiweitang_network.md](zju_ziplab_zhiweitang_network.md)。
 
 ### 4. 本科科研助理（RA）出站去向
 
@@ -92,14 +92,14 @@ ZIP Lab 的 RA 培养输出是其招生体系的亮点：据官网"Alumni"页，
 
 - **阿德莱德谱系**：博士导师沈春华之外，Ian Reid、Richard Hartley（Motion Mamba（ECCV 2024）、Motion Anything（SIGGRAPH Asia）的共同作者，二人为阿德莱德机器人视觉学派代表人物）、Qi Wu 吴琦（Adelaide 交互视觉—语言方向，ModaVerse（CVPR 2024）、LVLM-Playground（ICLR 2025）、Sparsity Forcing（ICLR 2026）等合作）构成其博士阶段的学术共同体；早期代表论文 Parallel Attention（CVPR 2018）即与 Qi Wu、沈春华、Ian Reid、Anton van den Hengel 合作完成。
 - **蒙纳士谱系**：Gholamreza Haffari（MiniCache（NeurIPS 2024）、FPSAttention（NeurIPS 2025 Spotlight）、ReCA 等合作的资深教授）、Tat-Jen Cham（新加坡南洋理工大学，MVSplat/MVSplat360/Feed-Forward 3D 综述合作者）、Hamid Rezatofighi（Video-LLM 实证研究，CVPR 2026）等。其蒙纳士时期的学生（Jing Liu、Akide Liu、Jin Ye、Zhuokun Chen、Sidong Feng 等）仍在读或近期毕业，形成跨校师生网络的延续。
-- **欧洲与北美**：Marc Pollefeys（ETH/微软）、Andreas Geiger（图宾根大学，MVSplat）、Andrea Vedaldi（牛津大学 VGG，MVSplat360）、Anima Anandkumar（加州理工）与 NVIDIA 研究团队（T-Stitch，ICLR 2025，代码开源 NVlabs）、Song Han（麻省理工学院，TriAttention，ICML 2026）、Zhangyang Wang（伊利诺伊大学香槟分校）、Yang You（新加坡国立大学，RAPID³/Agent-as-a-Router/WorldOlympiad 等多篇）等，构成其在大模型效率与世界模型方向的国际同行网络。
+- **欧洲与北美**：Marc Pollefeys（ETH/微软）、Andreas Geiger（图宾根大学，MVSplat）、Andrea Vedaldi（牛津大学 VGG，MVSplat360）、Anima Anandkumar（加州理工）与 NVIDIA 研究团队（T-Stitch，ICLR 2025，代码开源 NVlabs）、Song Han（麻省理工学院，TriAttention，ICML 2026）、Zhangyang Wang（德克萨斯大学奥斯汀分校）、Yang You（新加坡国立大学，RAPID³/Agent-as-a-Router/WorldOlympiad 等多篇）等，构成其在大模型效率与世界模型方向的国际同行网络。
 - **墨尔本本地网络**：Hong Zhou（阿里达摩院系研究者，ZipAR、ZipVL、ZipCache 等系列合作者；另一机构归属待核实）为浙大—澳洲之间的高频桥梁型合作者。
 
 ## 五、业界合作关系深度分析
 
 ZIP Lab 招生海报明确写明"实验室与大厂联系极为密切……提供充足的算力"，其官网与开源代码组织也印证了这一点：多个代表项目的代码发布于企业 GitHub 组织（github.com/alibaba-damo-academy、github.com/microsoft、github.com/NVlabs 等）。其产业合作呈现"阿里达摩院深绑定 + 微软/英伟达项目级合作 + 字节/DeepSeek 人才双向流动"的三层结构。
 
-- **阿里巴巴达摩院（最核心产业伙伴）**：这是 ZIP Lab 合作深度与广度最高的企业。证据链包括：(1) 多篇论文的官方代码托管于达摩院 GitHub 组织（WorldAttention、K-Forcing、WorldOlympiad、Inferix 等），且达摩院系研究者（Fan Wang、Jiasheng Tang、Wangbo Zhao、Kaipeng Zhang、Hong Zhou 等）长期出现在署名中；(2) 研究助理 Zhiwei Tang 为"阿里达摩院 & 浙江大学"联合培养身份（实验室官网明示）；(3) 毕业生 Yefei He 入职达摩院并获 AliStar 顶尖人才计划（实验室官网明示）；(4) 与通义千问/Qwen 团队合作 FlashQLA（Qwen 官方博客发布，作者含 Junyang Lin、Jingren Zhou、Rui Men、Bo Zheng 等阿里通义团队核心成员）。合作主题覆盖视频世界模型（WorldAttention、WorldOlympiad）、高效推理引擎（Inferix）、扩散模型加速（FlashAR、Few-Step Distillation、RAPID³）与大模型解码（K-Forcing）。
+- **阿里巴巴达摩院（最核心产业伙伴）**：这是 ZIP Lab 合作深度与广度最高的企业。证据链包括：(1) 多篇论文的官方代码托管于达摩院 GitHub 组织（WorldAttention、K-Forcing、WorldOlympiad、Inferix 等），且达摩院系研究者（Fan Wang、Jiasheng Tang、Wangbo Zhao、Kaipeng Zhang、Hong Zhou 等）长期出现在署名中；(2) 研究助理 Zhiwei Tang 为"阿里达摩院 & 浙江大学"联合培养身份（实验室官网明示，详见本目录 Zhiwei Tang 专项报告）；(3) 毕业生 Yefei He 入职达摩院并获 AliStar 顶尖人才计划（实验室官网明示）；(4) 与通义千问/Qwen 团队合作 FlashQLA（Qwen 官方博客发布，作者含 Junyang Lin、Jingren Zhou、Rui Men、Bo Zheng 等阿里通义团队核心成员）。合作主题覆盖视频世界模型（WorldAttention、WorldOlympiad）、高效推理引擎（Inferix）、扩散模型加速（FlashAR、Few-Step Distillation、RAPID³）与大模型解码（K-Forcing）。
 - **微软（项目级合作）**：World-R1（ICML 2026，代码发布于 github.com/microsoft，项目页 aka.ms/world-r1）与 Latent Spatial Memory（项目页托管于 microsoft.github.io，学生 Xiaoxuan He 参与的 Flash-GRPO 亦有微软研究员合著），显示其与微软研究院在视频生成对齐与视频世界模型记忆机制方向的实质合作。
 - **英伟达（NVIDIA）**：T-Stitch（ICLR 2025）与 NVIDIA 研究团队（De-An Huang、Weili Nie、Zhiding Yu、Chaowei Xiao 及 Caltech Anima Anandkumar）合作，属扩散模型高效采样的项目级合作。
 - **字节跳动（人才双向流动）**：三位 2024 届蒙纳士博士毕业生入职字节 Seed（美国、悉尼、新加坡三地），其中 Jing Liu 获 Top Seed 计划；实验室本身亦持续产出被字节系广泛引用的高效化成果。

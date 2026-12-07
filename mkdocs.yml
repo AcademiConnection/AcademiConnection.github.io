@@ -441,6 +441,7 @@ nav:
       - ZIP Lab:
           - 总览: zju_ziplab_faculty_network/README.md
           - 庄博涵: zju_ziplab_faculty_network/zju_ziplab_zhuangbohan_network.md
+          - Zhiwei Tang: zju_ziplab_faculty_network/zju_ziplab_zhiweitang_network.md
   - NJU:
       - 首页: institutions/nju.md
       - LAMDA 实验室:
@@ -1110,6 +1111,19 @@ nav:
           - 陈汉华: hust_cgcl_faculty_network/hust_cgcl_chenhanhua_network.md
           - 石宣化: hust_cgcl_faculty_network/hust_cgcl_shixuanhua_network.md
           - 刘方明: hust_cgcl_faculty_network/hust_cgcl_liufangming_network.md
+      - 信息存储系统教育部重点实验室（STLab）:
+          - 总览: hust_stlab_faculty_network/README.md
+          - 冯丹: hust_stlab_faculty_network/hust_stlab_fengdan_network.md
+          - 周可: hust_stlab_faculty_network/hust_stlab_zhouke_network.md
+          - 王芳: hust_stlab_faculty_network/hust_stlab_wangfang_network.md
+          - 华宇: hust_stlab_faculty_network/hust_stlab_huayu_network.md
+          - 谭支鹏: hust_stlab_faculty_network/hust_stlab_tanzhipeng_network.md
+          - 胡燏翀: hust_stlab_faculty_network/hust_stlab_huyuchong_network.md
+          - 童薇: hust_stlab_faculty_network/hust_stlab_tongwei_network.md
+          - 万继光: hust_stlab_faculty_network/hust_stlab_wanjiguang_network.md
+          - 陈俭喜: hust_stlab_faculty_network/hust_stlab_chenjianxi_network.md
+          - 曹强: hust_stlab_faculty_network/hust_stlab_caoqiang_network.md
+          - 谢雨来: hust_stlab_faculty_network/hust_stlab_xieyulai_network.md
   - NWPU:
       - 首页: institutions/nwpu.md
       - ASLP@NPU 实验室:
