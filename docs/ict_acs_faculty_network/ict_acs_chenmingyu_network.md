@@ -58,7 +58,7 @@
 
 | 论文 | 发表处与年份 | 本人署名位次 | 说明 |
 |------|--------------|--------------|------|
-| HMTT: A Platform Independent Full-System Memory Trace Monitoring System | ACM SIGMETRICS 2008 | 第2作者（一作包云岗，末位范建平） | 访存采集工具的开山论文，后发展为四代HMTT |
+| HMTT: A Platform Independent Full-System Memory Trace Monitoring System | ACM SIGMETRICS 2008 | 第2作者（一作包云岗，末位樊建平） | 访存采集工具的开山论文，后发展为四代HMTT |
 | DMA Cache: Using On-Chip Storage to Architecturally Separate I/O Data from CPU Data | IEEE HPCA-16, 2010 | 第4作者（末位） | 与胡伟武、包云岗合作，I/O数据通路与片上存储的体系结构分离 |
 | SMAT: An Input Adaptive Auto-Tuner for Sparse Matrix-Vector Multiplication | ACM PLDI 2013, pp.117-126 | 第3作者 | 与谭光明、孙凝晖合作，稀疏计算自动调优 |
 | Going Vertical in Memory Management: Handling Multiplicity by Multi-policy | ACM ISCA 2014 | 第5作者（共6人） | 内存管理多策略垂直整合，一作刘磊 |
@@ -75,7 +75,7 @@
 
 | 姓名 | 层次 | 可确证的代表工作 | 去向与备注 |
 |------|------|------------------|------------|
-| 包云岗 | 博士 | HMTT（SIGMETRICS 2008一作、TACO 2014） | 现任计算所副所长、ACS主任。国科大陈明宇导师页未列其名，本行依据包云岗本人主页：其写明HMTT是"my Ph.D. project supervised by Prof. Mingyu Chen"，这是"陈明宇为其博士导师"最硬的一手证据；范建平为HMTT论文末位作者，二手资料多记为二人共同指导 |
+| 包云岗 | 博士 | HMTT（SIGMETRICS 2008一作、TACO 2014） | 现任计算所副所长、ACS主任。国科大陈明宇导师页未列其名，本行依据包云岗本人主页：其写明HMTT是"my Ph.D. project supervised by Prof. Mingyu Chen"，这是"陈明宇为其博士导师"最硬的一手证据；樊建平为HMTT论文末位作者，二手资料多记为二人共同指导 |
 | 卢天越 | 硕士（计算机技术）→博士（系统结构） | IMPULP、DASICS、ANIMo、CoroAMU、JCST 2025综述 | 现为ACS助理研究员，安全系统组负责人，属"学生—同事"转化最完整的一例 |
 | 赵阳洋 | 博士（2020年毕业） | IMPULP一作（JCST 2020）、HCMA（NAS 2019） | 2020年入职ACS，现为助理研究员/工程师，参与香山南湖核验证、先导C类专项与华为项目 |
 | 陈荔城 | 博士 | MIMS一作（JCST 2014）、CMD（VEE 2014） | 去向公开资料未披露 |
@@ -174,4 +174,4 @@
 12. [中国科学院大学：包云岗](https://people.ucas.ac.cn/~baoyg)：其工作经历与"计算所-华为战略合作项目"角色，用于区分中心层面与实验室层面的产业合作。
 13. [刘宇航课题组主页](https://liuyuhang.cc/)与[负责人页](https://liuyuhang.cc/leader.html)：用于界定刘宇航为同事而非学生（北航2013年博士、伊利诺伊理工博士后、2015年入所）。
 14. [知乎·JCST重点推荐：陈明宇团队《A Survey of Hardware-Assisted Intra-Address Space Protections》](https://zhuanlan.zhihu.com/p/1974502746179798445)：JCST 40(5), 2025，署名单位含中关村实验室。
-15. 交叉参照（勿混淆）：本仓 `pages/docs/ict_chip_faculty_network/ict_chip_baoyungang_network.md` 记包云岗博士导师为"范建平研究员和陈明宇研究员"，其中"陈明宇"一环已由包云岗本人主页确证，"范建平"一环仍属二手口径。
+15. 交叉参照（勿混淆）：本仓 `pages/docs/ict_chip_faculty_network/ict_chip_baoyungang_network.md` 记包云岗博士导师为"樊建平研究员和陈明宇研究员"，其中"陈明宇"一环已由包云岗本人主页确证，"樊建平"一环仍属二手口径。
